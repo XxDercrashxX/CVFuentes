@@ -55,3 +55,19 @@ h3 {
 h2 {
     text-transform: uppercase;
 }
+
+.links {
+    padding: 50px 20px 50px 20px;
+}
+
+.border_parraph{
+    border: 10px;
+    border-radius: 10px;
+    border-style: double;
+    border-color: black;
+}
+
+.links{
+    text-align: center;
+    margin: 10px 5px 10px 5px;
+}
